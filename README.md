@@ -2,11 +2,12 @@
 
 This repository contains the Lab 5 submission for keyword spotting on the Arduino Nano 33 BLE.
 
-## Required files
+## Submission files
 
 - `TinyML_Lab5_Google_Colab_Completed.ipynb` — completed software notebook
-- `Arduino/micro_speech_lab5/` — Arduino sketch used for deployment
-- `EE446_TinyML_Lab5_Report_Andrew_Tan.pdf` — answers to the five submission questions, including the Serial Monitor result
+- `micro_speech_lab5.ino` and the accompanying `.cpp`/`.h` files — Arduino deployment sketch
+- `micro_speech_lab5.zip` — compressed backup of the Arduino sketch
+- `EE446_TinyML_Lab5_Report_Overleaf_Andrew_Tan.pdf` — answers to all five submission questions, including the Serial Monitor screenshot
 
 ## Result
 
@@ -15,7 +16,7 @@ The deployed INT8 TensorFlow Lite Micro model recognized both target keywords:
 - `Heard yes (216)`
 - `Heard no (207)`
 
-The quantized model size was 19,104 bytes.
+The exported model is stored in `micro_features_model.cpp`, with `g_model_len = 19104` bytes.
 
 ## Student
 
